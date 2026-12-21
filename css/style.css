@@ -1,0 +1,21 @@
+body { background: #e9dcbc radial-gradient(circle, transparent 40%, rgba(90,60,30,.25)) fixed !important; color: #3b2a1a !important; font-family: "Courier New", Courier, monospace !important; min-height: 100vh; }
+h2, h3, .marka { color: #3b2a1a !important; font-family: "Times New Roman", Georgia, serif !important; }
+.ust { text-align: center; max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem .75rem; border-bottom: 4px double #5a3c1e; }
+.marka { display: block; font-size: 2.6rem; font-variant: small-caps; letter-spacing: .15em; }
+.duzen { display: grid; grid-template-columns: 300px 1fr; gap: 1.5rem; max-width: 1100px; margin: 1.5rem auto; padding: 0 1rem; align-items: start; }
+.panel, .kitap { background: #f4ead0; border: 1px solid #5a3c1e; box-shadow: 4px 4px 0 rgba(59,42,26,.35); }
+.panel { padding: 1.25rem; outline: 1px solid #5a3c1e; outline-offset: -7px; }
+.form-control { background: transparent !important; border: 0 !important; border-bottom: 2px dotted #5a3c1e !important; border-radius: 0 !important; color: #3b2a1a !important; box-shadow: none !important; }
+.form-control:focus { border-bottom-style: solid !important; }
+.btn { border-radius: 0 !important; font-family: inherit; text-transform: uppercase; background: transparent !important; color: #3b2a1a !important; border: 2px solid #5a3c1e !important; }
+.btn-primary { background: #6b1f1f !important; color: #f4ead0 !important; border-color: #6b1f1f !important; }
+.btn-outline-danger { color: #8b1e1e !important; border-color: #8b1e1e !important; }
+.btn:hover { filter: brightness(1.2); }
+.raf { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1.25rem; }
+.kitap { display: flex; flex-direction: column; text-align: center; padding: 1.25rem; overflow-wrap: anywhere; }
+.kitap h3 { font-size: 1.35rem; margin: .75rem 0 .25rem; border-bottom: 1px solid #5a3c1e; padding-bottom: .5rem; }
+.etiket { align-self: center; font-size: .75rem; text-transform: uppercase; border: 1px dashed #5a3c1e; padding: .1rem .6rem; }
+.yazar { font-style: italic; }
+.butonlar { margin-top: auto; }
+.bos { text-align: center; border: 2px dashed #5a3c1e; padding: 3rem 1rem; }
+@media (max-width: 700px) { .duzen { grid-template-columns: 1fr; } }
